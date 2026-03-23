@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.parking.service.BookingServiceTimeRulesTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.706 s -- in com.parking.service.BookingServiceTimeRulesTest
